@@ -1,3 +1,6 @@
+AJ,54,5,7674,false,0,false,false,false,false,50,false,false,true,4,NA,NA,false,false,No Card,
+AJ,57,1,3323,false,0,false,false,false,false,45,false,false,true,3,NA,NA,false,false,No Card,
+AJ,59,6,2342,false,5,false,false,false,false,0,false,false,false,1,NA,NA,true,false,No Card,Got spoon fed into the hopper and still died
 KB,1,4,4925,false,0,false,false,false,true,0,false,false,false,2,NA,NA,false,false,No Card,
 D.S.,11,6,131,true,5,false,false,false,true,0,false,false,true,3,NA,NA,false,true,No Card,Intake broke
 D.S.,12,6,4905,true,5,false,false,false,true,20,false,false,true,3,NA,NA,false,false,No Card,Shooter half broken
@@ -75,6 +78,12 @@ EV,27,5,10138,false,5,false,false,false,false,0,false,false,true,2,NA,NA,false,f
 EV,28,5,8421,true,0,false,false,false,false,10,false,false,true,2,NA,NA,false,false,No Card,
 EV,29,5,10937,true,0,false,false,false,false,0,false,false,false,1,NA,NA,false,false,No Card,
 EV,30,5,509,false,0,false,false,false,false,15,true,false,true,4,NA,NA,false,false,No Card,8724 hit a cool emote
+EV,42,4,811,false,10,false,false,false,false,10,true,false,true,4,NA,NA,false,false,No Card,Stopped shooting
+EV,43,4,95,true,0,false,false,false,false,105,false,false,true,4,NA,NA,false,false,No Card,
+EV,44,4,319,true,20,false,false,false,true,40,false,false,true,4,NA,NA,true,false,No Card,Truly an upset
+EV,58,1,8724,true,30,false,false,false,true,95,true,false,true,4,S,NA,false,false,No Card,
+EV,59,2,4925,true,10,false,false,false,false,5,false,false,true,4,NA,NA,false,false,No Card,Fed human players
+EV,60,4,10937,true,0,false,false,false,false,5,true,false,true,4,NA,NA,false,false,No Card,The little bot that could
 LH,1,5,1729,true,0,false,true,false,false,110,true,false,true,2,S,NA,false,false,No Card,
 LH,2,5,3323,true,5,false,false,false,false,35,false,false,true,3,S,NA,false,false,No Card,hit teammate off bump
 LH,3,5,8421,true,0,false,false,false,false,15,false,false,false,1,NA,NA,false,false,No Card,
@@ -98,6 +107,9 @@ LH,42,5,10937,true,0,false,false,false,false,0,false,false,false,3,NA,NA,false,f
 LH,43,5,10138,true,5,false,false,false,false,0,false,false,false,2,NA,NA,false,true,No Card,did basically nothing
 LH,44,5,138,false,0,false,false,false,false,0,false,false,false,1,NA,NA,true,false,No Card,died immediately
 LH,45,5,1247,true,0,false,false,false,false,0,false,false,true,3,NA,NA,false,false,No Card,did nothing
+LH,55,5,4925,true,5,false,false,false,false,0,true,false,true,3,NA,NA,false,false,No Card,shooter mechanism failed? only drove around all match after autonomous
+LH,59,3,348,false,0,false,false,false,false,10,false,false,true,3,S,NA,false,false,No Card,
+LH,62,5,3323,true,5,false,false,false,false,50,false,false,true,3,S,NA,false,false,No Card,
 Bn,7,1,7314,false,0,false,false,false,false,0,false,false,false,4,NA,NA,false,false,No Card,Didn窶冲 have an intake and had a very weak shooter.
 Bn,8,1,11157,true,0,false,false,false,false,10,false,false,true,4,NA,NA,false,false,No Card,Spent a lot of time traveling around the neutral zone and had a slow fire rate
 Bn,9,1,4905,false,15,false,false,false,true,35,false,false,true,3,NA,NA,false,false,No Card,Good accuracy

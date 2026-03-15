@@ -17,8 +17,8 @@ function readCSV() {
     rows.forEach(row => {
         if (row.length > 9) {
             const key = row[3]; // Column 4
-            const autoFuel = parseFloat(row[7]); // Column 7
-            const teleFuel = parseFloat(row[9]); // Column 9
+            const autoFuel = parseFloat(row[5]); // Column 7
+            const teleFuel = parseFloat(row[10]); // Column 9
 
             if (!groups[key]) {
                 groups[key] = {
@@ -49,17 +49,23 @@ function readCSV() {
         const g = groups[key];
         g.autoAverage = g.autoCount ? (g.autoSum / g.autoCount).toFixed(2) : 0;
         g.teleAverage = g.teleCount ? (g.teleSum / g.teleCount).toFixed(2) : 0;
-        g.matchNumbers = (g.rows.map(r => r[2])); // Column 3 for match numbers
+        g.matchNumbers = (g.rows.map(r => r[1])); // Column 3 for match numbers
         g.matchList = g.matchNumbers.join(', ');
-        g.canOutpost = (g.rows.filter(r => r[4] === "Outpost")) + (g.rows.filter(r => r[11] === "Outpost")); // Column 4 for Outpost
-        g.canDepot = (g.rows.filter(r => r[5] === "Depot")) + (g.rows.filter(r => r[12] === "Depot")); // Column 5 for Depot
-        g.canNeutral = (g.rows.filter(r => r[6] === "Neutral_Zone")) + (g.rows.filter(r => r[13] === "Neutral_Zone")); // Column 6 for Neutral_Zone
+        g.canOutpost = (g.rows.filter(r => r[7] !== true)) + (g.rows.filter(r => r[17] === true)); // Column 4 for Outpost
+        g.canDepot = (g.rows.filter(r => r[8] === true)) + (g.rows.filter(r => r[18] === true)); // Column 5 for Depot
+        g.canNeutral = g.rows.reduce((max, r) => {
+            const autoN = r[9]; // Column 8 for autoClimb
+            const teleN = r[19];
+            if (autoN === "true" || teleN === "true") return "Yes";
+            return max;
+        }, "None");
         g.highestClimb = g.rows.reduce((max, r) => {
-            const climb = r[14]; // Column 8 for autoClimb
-            if (climb === "") return "None";
-            if (climb === "t3" && max !== "Climbed") return "Tier 3";
-            if (climb === "t2" && max !== "Climbed" && max !== "t3") return "Tier 2";
-            if (climb === "t1" && max !== "Climbed" && max !== "t3" && max !== "t2") return "Tier 1";
+            const climb = r[15]; // Column 8 for autoClimb
+            if (climb === "L3" && max !== "Climbed") return "Tier 3";
+            if (climb === "L2" && max !== "Climbed" && max !== "L3") return "Tier 2";
+            if (climb === "L1" && max !== "Climbed" && max !== "L3" && max !== "L2") return "Tier 1";
+            if (climb === "S" && max !== "Climbed" && max !== "L3" && max !== "L2") return "Tier 1";
+            if (climb === "NA" && max !== "Climbed" && max !== "L3" && max !== "L2" && max !== "L1") return "None";
             return max;
         }, "None");
         if (g.canOutpost.length > 0) {

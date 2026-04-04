@@ -1,189 +1,136 @@
-AJ,54,5,7674,false,0,false,false,false,false,50,false,false,true,4,NA,NA,false,false,No Card,
-AJ,57,1,3323,false,0,false,false,false,false,45,false,false,true,3,NA,NA,false,false,No Card,
-AJ,59,6,2342,false,5,false,false,false,false,0,false,false,false,1,NA,NA,true,false,No Card,Got spoon fed into the hopper and still died
-KB,1,4,4925,false,0,false,false,false,true,0,false,false,false,2,NA,NA,false,false,No Card,
-D.S.,11,6,131,true,5,false,false,false,true,0,false,false,true,3,NA,NA,false,true,No Card,Intake broke
-D.S.,12,6,4905,true,5,false,false,false,true,20,false,false,true,3,NA,NA,false,false,No Card,Shooter half broken
-D.S.,31,3,1073,true,0,false,false,false,false,55,true,false,true,1,S,NA,false,false,No Card,
-D.S.,32,3,501,true,5,false,false,false,false,20,true,false,true,3,NA,NA,false,false,No Card,Slow
-D.S.,33,3,1247,false,0,false,false,false,false,0,false,false,false,1,NA,NA,false,false,No Card,No shooter or intake
-D.S.,34,3,11157,true,5,false,false,false,false,5,false,false,true,3,NA,NA,false,false,No Card,Intake broke; parts scattered throughout field
-D.S.,35,3,11175,true,0,false,false,false,false,0,false,false,true,2,NA,NA,false,false,No Card,Appears to not be able to leave neutral zone
-D.S.,36,3,131,true,5,false,false,false,true,60,false,false,true,1,S,NA,false,false,No Card,
-D.S.,37,3,811,true,5,false,false,false,false,20,false,false,true,3,NA,NA,false,false,No Card,Intake broke
-D.S.,38,3,6690,false,0,false,false,false,false,0,false,false,false,1,NA,NA,false,false,No Card,Got stuck on balls; awkward shooter; intake; and hopper; slow
-D.S.,39,3,58,true,0,false,false,false,false,50,true,false,true,1,NA,NA,false,false,No Card,Only moving bot on team
-D.S.,40,3,8724,true,20,false,false,false,true,50,false,false,true,4,S,NA,false,false,No Card,
-D.S.,13,6,3323,false,0,false,false,false,false,0,false,false,false,1,NA,NA,true,false,No Card,Broke down very quickly
-D.S.,46,6,4905,true,0,false,false,false,false,45,true,false,true,3,S,NA,false,false,No Card,Weird intake
-D.S.,47,6,3467,true,60,false,false,false,true,100,true,false,true,1,NA,NA,true,false,No Card,Broke with a minute left and STILL got supercharged
-D.S.,48,6,501,true,5,false,false,false,false,20,false,false,true,3,NA,NA,false,false,No Card,
-D.S.,50,6,4925,false,5,false,false,false,false,0,false,false,false,1,NA,NA,false,false,No Card,Does not have an intake; got bullied
-D.S.,1,6,11175,false,0,false,false,false,false,0,false,false,false,1,NA,NA,true,false,No Card,No intake
-D.S.,15,6,9096,false,0,false,false,false,false,0,false,false,false,1,NA,NA,true,false,No Card,Did not move entire match
-D.S.,16,5,1277,false,0,false,false,false,false,0,false,false,false,1,NA,NA,false,false,No Card,Bad intake; inaccurate shooter
-D.S.,17,5,3467,true,50,false,false,false,true,75,false,false,true,3,NA,NA,true,false,No Card,Broke halfway through (and still scored over 100)
-D.S.,18,5,126,true,10,false,false,false,false,15,false,false,true,1,S,NA,false,false,No Card,
-D.S.,20,5,11269,false,0,false,false,false,false,0,false,false,false,1,NA,NA,true,false,No Card,Stuck then died
-KB,2,4,7314,false,0,false,false,false,false,0,false,false,true,2,NA,NA,false,false,No Card,
-KB,12,4,3467,true,15,false,false,false,true,165,false,false,false,1,S,NA,false,false,No Card,
-KB,13,4,11269,false,0,false,false,false,false,0,false,false,true,2,NA,NA,false,true,No Card,defended during tele
-KB,14,4,6690,false,0,false,false,false,false,0,false,false,false,1,NA,NA,false,false,No Card,got stuck
-KB,15,4,509,true,0,false,false,false,false,0,false,false,true,4,NA,NA,false,false,No Card,this is the one with the dual turret
-KB,22,3,319,false,15,false,false,false,true,35,false,false,false,1,S,NA,false,false,No Card,
-KB,23,3,8724,true,0,false,false,false,true,30,false,false,true,3,S,NA,false,false,No Card,
-KB,1,1,138,false,0,false,false,false,false,20,false,false,true,2,NA,NA,false,false,No Card,
-KB,25,3,348,false,0,false,false,false,false,25,false,false,false,3,NA,NA,false,false,No Card,
-KB,26,3,9055,false,0,false,false,false,false,0,false,false,true,3,NA,NA,false,false,No Card,
-KB,27,3,9096,false,0,false,false,false,false,0,false,false,true,3,NA,NA,false,false,No Card,
-KB,3,4,1277,false,0,false,false,false,false,0,false,false,true,2,L1,PU,false,false,No Card,pick-up seemed to be broken
-KB,28,3,58,false,15,false,false,false,true,80,false,false,false,1,S,NA,false,false,No Card,
-KB,29,3,467,true,0,false,false,false,true,70,false,false,true,2,S,NA,false,false,No Card,
-KB,4,4,319,true,0,false,false,false,false,80,true,false,true,2,NA,NA,false,false,No Card,
-KB,5,4,11269,false,0,false,false,false,false,0,false,false,true,2,NA,NA,false,false,No Card,got stuck on balls in neutral
-KB,6,4,1073,true,5,false,false,false,true,75,false,false,true,1,S,NA,false,false,No Card,helped unstick robots that were stuck
-KB,8,4,467,true,5,false,false,false,false,45,false,false,true,2,S,NA,false,false,No Card,
-KB,9,4,811,false,5,false,false,false,false,30,false,false,true,3,S,NA,false,false,No Card,
-KB,11,4,131,true,0,false,false,false,true,5,false,false,true,3,NA,NA,false,true,No Card,defended during tele because they were broken
-KB,11,4,131,true,0,false,false,false,true,5,false,false,true,3,NA,NA,false,true,No Card,defended during tele because they were broken
-RR,1,2,6690,false,0,false,false,false,false,0,false,false,false,1,NA,NA,false,false,No Card,I don窶冲 think it did much 
-RR,2,2,58,false,0,false,false,false,false,20,false,false,true,1,NA,NA,false,false,No Card,
-RR,4,2,4905,true,0,false,false,false,false,20,false,false,true,1,NA,NA,false,false,No Card,
-RR,5,2,7674,true,20,false,false,false,false,35,false,false,false,1,NA,NA,false,false,No Card,
-RR,11,2,509,true,0,false,false,false,false,20,false,false,true,1,NA,NA,false,false,No Card,
-RR,12,2,8421,true,10,false,true,false,false,20,false,false,false,1,NA,NA,false,false,No Card,
-RR,13,2,58,true,5,false,true,false,false,15,false,false,true,1,NA,NA,false,false,No Card,
-RR,14,3,131,false,0,false,false,false,false,10,false,false,false,1,NA,NA,false,false,No Card,
-RR,15,3,95,true,20,false,false,false,false,10,false,false,false,1,NA,NA,false,false,No Card,
-RR,16,3,1247,true,5,false,false,false,false,5,false,false,true,1,NA,NA,false,false,No Card,
-RR,17,3,2342,false,0,false,false,false,false,5,false,false,true,1,NA,NA,false,false,No Card,
-RR,18,3,7314,false,0,false,false,false,false,15,true,false,false,1,NA,NA,false,false,No Card,
-RR,19,3,95,true,5,false,true,false,false,25,false,false,true,1,NA,NA,false,false,No Card,
-RR,27,3,1729,true,5,false,false,false,false,15,false,false,false,1,NA,NA,false,false,No Card,
-RR,28,3,1073,true,5,false,false,false,true,35,false,false,false,1,NA,NA,false,false,No Card,
-RR,29,3,11157,true,5,false,false,false,false,15,false,false,false,1,NA,NA,false,false,No Card,
-RR,30,3,10138,false,0,false,false,false,false,10,false,false,true,1,NA,NA,false,false,No Card,
-EV,1,1,1247,true,0,false,true,false,false,5,true,false,true,3,S,NA,false,false,No Card,
-EV,2,1,138,false,0,false,false,false,false,5,true,false,true,2,NA,NA,true,false,No Card,
-EV,3,1,126,true,0,false,false,false,false,25,true,false,false,2,S,NA,false,false,No Card,Inconsistent shooting
-EV,4,1,2342,false,0,false,false,false,false,25,true,false,true,4,S,NA,false,false,No Card,
-EV,5,1,3467,true,50,false,false,false,true,220,false,false,true,4,S,NA,false,false,No Card,
-EV,21,5,11175,true,5,false,false,false,false,0,false,false,true,4,S,NA,false,false,No Card,
-EV,22,5,501,true,5,false,false,false,false,10,true,false,true,4,S,NA,false,false,No Card,
-EV,23,5,8421,true,0,false,false,false,false,20,false,false,true,1,S,NA,false,false,No Card,
-EV,24,5,11269,false,0,false,false,false,false,0,false,false,false,1,NA,NA,false,false,No Card,Barely drives
-EV,25,5,11175,true,0,false,false,false,false,0,false,false,true,4,NA,NA,false,false,No Card,
-EV,26,5,6690,false,0,false,false,false,false,0,false,false,false,1,NA,NA,false,false,No Card,Barely drives
-EV,27,5,10138,false,5,false,false,false,false,0,false,false,true,2,NA,NA,false,false,No Card,
-EV,28,5,8421,true,0,false,false,false,false,10,false,false,true,2,NA,NA,false,false,No Card,
-EV,29,5,10937,true,0,false,false,false,false,0,false,false,false,1,NA,NA,false,false,No Card,
-EV,30,5,509,false,0,false,false,false,false,15,true,false,true,4,NA,NA,false,false,No Card,8724 hit a cool emote
-EV,42,4,811,false,10,false,false,false,false,10,true,false,true,4,NA,NA,false,false,No Card,Stopped shooting
-EV,43,4,95,true,0,false,false,false,false,105,false,false,true,4,NA,NA,false,false,No Card,
-EV,44,4,319,true,20,false,false,false,true,40,false,false,true,4,NA,NA,true,false,No Card,Truly an upset
-EV,58,1,8724,true,30,false,false,false,true,95,true,false,true,4,S,NA,false,false,No Card,
-EV,59,2,4925,true,10,false,false,false,false,5,false,false,true,4,NA,NA,false,false,No Card,Fed human players
-EV,60,4,10937,true,0,false,false,false,false,5,true,false,true,4,NA,NA,false,false,No Card,The little bot that could
-LH,1,5,1729,true,0,false,true,false,false,110,true,false,true,2,S,NA,false,false,No Card,
-LH,2,5,3323,true,5,false,false,false,false,35,false,false,true,3,S,NA,false,false,No Card,hit teammate off bump
-LH,3,5,8421,true,0,false,false,false,false,15,false,false,false,1,NA,NA,false,false,No Card,
-LH,4,5,10138,false,0,false,false,false,false,0,false,false,false,1,NA,NA,false,false,No Card,no blue team 2 robot
-LH,5,5,501,true,0,false,false,false,false,10,false,false,true,3,S,NA,false,false,No Card,intake broke
-LH,17,1,2342,true,5,false,false,false,false,35,false,false,true,4,S,NA,false,false,No Card,
-LH,18,1,4909,true,20,false,false,false,true,115,true,false,true,3,S,NA,false,false,No Card,
-LH,19,1,166,true,5,false,false,false,false,125,true,false,true,3,S,NA,false,false,No Card,
-LH,21,1,467,true,15,false,false,false,true,90,false,false,true,2,S,NA,false,false,No Card,
-LH,22,1,1277,true,0,false,true,false,false,25,true,false,true,2,L1,PU,false,false,No Card,
-LH,23,1,11157,true,5,false,false,false,false,15,false,false,true,3,S,NA,false,false,No Card,
-LH,24,1,1247,false,0,false,false,false,false,20,true,false,false,1,S,NA,false,false,No Card,
-LH,25,1,509,true,0,false,true,false,false,40,true,false,true,2,S,NA,false,false,No Card,
-LH,31,6,6690,false,0,false,false,false,false,0,false,false,true,1,NA,NA,false,false,No Card,drove around a bit and accomplished nothing
-LH,32,6,1729,true,15,false,false,false,true,95,false,false,true,2,S,NA,false,false,No Card,
-LH,33,6,95,true,5,false,false,false,true,175,true,false,true,3,S,NA,false,false,No Card,was being fed the whole time
-LH,34,6,58,false,5,false,false,false,false,70,true,false,true,3,S,NA,false,false,No Card,
-LH,35,6,1729,true,0,false,false,false,true,110,false,false,true,2,S,NA,false,false,No Card,
-LH,41,5,11157,true,5,false,false,false,false,10,true,false,true,4,S,NA,false,false,No Card,
-LH,42,5,10937,true,0,false,false,false,false,0,false,false,false,3,NA,NA,false,false,No Card,did nothing
-LH,43,5,10138,true,5,false,false,false,false,0,false,false,false,2,NA,NA,false,true,No Card,did basically nothing
-LH,44,5,138,false,0,false,false,false,false,0,false,false,false,1,NA,NA,true,false,No Card,died immediately
-LH,45,5,1247,true,0,false,false,false,false,0,false,false,true,3,NA,NA,false,false,No Card,did nothing
-LH,55,5,4925,true,5,false,false,false,false,0,true,false,true,3,NA,NA,false,false,No Card,shooter mechanism failed? only drove around all match after autonomous
-LH,59,3,348,false,0,false,false,false,false,10,false,false,true,3,S,NA,false,false,No Card,
-LH,62,5,3323,true,5,false,false,false,false,50,false,false,true,3,S,NA,false,false,No Card,
-Bn,7,1,7314,false,0,false,false,false,false,0,false,false,false,4,NA,NA,false,false,No Card,Didn窶冲 have an intake and had a very weak shooter.
-Bn,8,1,11157,true,0,false,false,false,false,10,false,false,true,4,NA,NA,false,false,No Card,Spent a lot of time traveling around the neutral zone and had a slow fire rate
-Bn,9,1,4905,false,15,false,false,false,true,35,false,false,true,3,NA,NA,false,false,No Card,Good accuracy
-Bn,10,1,6690,false,0,false,false,false,false,0,false,false,false,1,NA,NA,false,false,No Card,Just stayed in their side and spun randomly. Didn窶冲 intake or shoot.
-Bn,11,1,1073,false,10,false,false,false,false,115,false,false,true,3,NA,NA,false,false,No Card,Scored a lot of points
-Bn,12,1,1729,true,5,false,false,false,true,80,false,false,true,4,NA,NA,false,false,No Card,Got very jittery at the end and was moving slower
-Bn,13,1,467,false,10,false,false,false,false,45,true,false,true,2,NA,NA,false,false,No Card,
-Bn,14,1,7674,false,0,false,false,false,false,55,false,false,true,2,NA,NA,false,false,No Card,Got stuck on fuel once
-Bn,15,1,95,false,5,false,false,false,false,50,true,false,true,2,NA,NA,false,false,No Card,Didn窶冲 try scoring during the last 20 seconds of the match
-Bn,26,1,3467,true,10,false,false,false,false,110,false,false,true,3,NA,NA,false,false,No Card,This bot 100% scored more than that but I had to talk to someone and I couldn窶冲 see it.
-Bn,28,1,1073,true,10,false,false,false,false,115,true,false,true,4,NA,NA,false,false,No Card,Scored a lot; but probably scored more than I recorded.
-Bn,29,1,4909,false,0,false,false,false,false,135,true,false,true,4,NA,NA,false,false,No Card,
-Bn,30,1,11175,false,5,false,false,false,false,25,true,false,true,2,NA,NA,false,false,No Card,
-Bn,32,1,1277,true,0,false,true,false,false,0,true,false,true,1,NA,NA,true,false,No Card,Only scored once and possibly died in their zone for the last 50 seconds
-Bn,33,1,131,true,10,false,false,false,true,60,true,false,true,4,NA,NA,false,false,No Card,
-Bn,34,1,4905,true,10,false,false,false,true,35,true,false,true,2,NA,NA,false,false,No Card,
-Bn,35,1,4909,true,25,false,false,false,false,45,true,false,true,4,NA,NA,false,false,No Card,
-Bn,46,3,509,true,0,false,false,false,false,25,true,false,true,4,NA,NA,false,false,No Card,Didn窶冲 grab fuel very quickly
-Bn,47,3,11157,true,5,false,false,false,false,0,false,false,true,4,NA,NA,false,true,No Card,Barely picked up any fuel and didn窶冲 score anything.
-Bn,48,3,319,true,10,false,false,false,true,0,false,false,true,1,NA,NA,true,false,No Card,Stopped in the middle of the field one third through the match and didn窶冲 move
-Bn,49,3,10138,false,5,false,false,false,false,0,false,false,true,2,NA,NA,false,false,No Card,Scored nothing during tele and just wandered around
-Bn,50,3,166,true,0,false,false,false,true,155,true,false,true,3,NA,NA,false,false,No Card,Hit the side of the bump during auto
-KB,44,4,319,true,20,false,false,false,true,120,false,false,true,3,S,NA,false,false,No Card,
-KB,45,4,58,true,10,false,false,false,false,40,false,false,true,3,S,NA,false,false,No Card,
-J.R.,6,6,1247,false,0,false,false,false,false,0,false,false,false,2,NA,NA,false,false,No Card,Got stuck on fuel
-J.R.,7,6,9055,false,0,false,false,false,false,0,false,false,false,1,NA,NA,true,false,No Card,Did not move from start
-J.R.,8,6,166,true,5,false,false,false,true,20,true,false,true,4,S,NA,false,false,No Card,
-J.R.,9,6,1277,true,0,false,false,false,false,5,false,false,true,2,F,PU,false,false,No Card,
-J.R.,10,6,4909,true,20,false,false,false,true,60,true,false,true,4,S,NA,false,false,No Card,
-J.R.,16,6,138,true,0,false,false,false,false,20,false,false,true,2,S,NA,false,false,No Card,
-J.R.,17,6,11157,true,0,false,false,false,false,5,false,false,true,1,S,NA,false,false,No Card,Missed nearly every shot
-J.R.,19,6,6690,false,0,false,false,false,false,0,false,false,false,1,S,NA,false,false,No Card,
-J.R.,20,6,348,false,0,false,false,false,false,20,false,false,true,4,L1,PU,false,false,No Card,
-J.R.,21,6,11175,true,10,false,false,false,false,5,false,false,true,1,S,NA,false,false,No Card,
-J.R.,22,6,501,true,0,false,false,false,false,10,false,false,true,4,S,NA,false,false,No Card,
-J.R.,23,6,8421,true,0,false,false,false,false,10,false,false,false,1,S,NA,false,false,No Card,
-J.R.,24,6,95,true,40,false,false,false,false,100,false,false,true,4,L1,PU,false,false,No Card,
-J.R.,25,6,319,true,5,false,false,false,true,15,false,false,true,4,S,NA,false,false,No Card,
-J.R.,36,2,138,false,0,false,false,false,false,30,false,false,true,1,S,NA,false,false,No Card,
-J.R.,37,2,319,true,20,false,false,false,true,50,true,false,true,4,S,NA,false,false,No Card,
-J.R.,38,2,9055,true,5,false,false,false,true,20,true,false,true,4,S,NA,false,false,No Card,
-J.R.,39,2,11269,false,0,false,false,false,false,0,false,false,false,1,NA,NA,true,false,No Card,Was dead from beginning
-J.R.,40,2,1073,true,20,false,false,false,true,30,true,false,true,4,S,NA,false,true,No Card,
-J.R.,46,5,8421,true,0,false,false,false,false,0,true,false,true,4,S,NA,false,false,No Card,Did not score
-J.R.,47,5,1073,false,0,false,false,false,false,25,false,false,true,1,S,NA,false,false,No Card,
-J.R.,48,5,6690,false,0,false,false,false,false,5,false,false,false,1,NA,NA,false,false,No Card,Did nothing
-J.R.,49,5,9055,true,0,false,false,false,true,20,true,false,true,4,S,NA,false,false,No Card,
-J.R.,50,5,138,true,5,false,false,false,false,45,true,false,true,2,S,NA,false,false,No Card,
-Epstein,6,5,811,true,5,false,false,false,false,30,true,false,true,4,NA,NA,false,false,No Card,Got stuck for a little 
-Woh... where am I - Biden,7,5,11175,true,0,false,false,false,false,0,false,false,false,1,NA,NA,false,false,No Card,Kit bot; no swerve; got stuck because of auto and didn't get unstuck
-Diddy,8,5,9096,false,0,false,false,false,false,0,false,false,false,4,NA,NA,false,true,No Card,I think the shooter is broken 
-sudo rm -rf --no-preserve-root,9,5,126,true,10,false,false,false,false,20,true,false,true,2,NA,NA,false,false,No Card,
-糟 China 糟 - trump,14,5,11175,true,0,false,false,false,false,0,false,false,true,2,NA,NA,false,true,No Card,Shooter doesn't work
-CRRROCKETTTT,15,5,10138,true,0,false,false,false,false,10,false,false,false,1,NA,NA,false,false,No Card,Kit bot; not good
-Larry,21,5,1247,true,0,false,false,false,false,10,false,false,false,1,NA,NA,false,false,No Card,Kit bot with swerve
-Ball remover 3000,22,5,319,true,20,false,false,false,true,60,true,false,true,1,NA,NA,false,false,No Card,Extremely big hopper; shooter missed a lot because under powered; would be amazing if higher power
-The island,23,4,811,true,0,false,false,false,true,15,false,false,false,1,NA,NA,true,false,No Card,
-Combs,25,4,319,true,10,false,false,false,true,20,false,false,true,1,NA,NA,false,false,No Card,Intake broke at beginning 
-Combs,26,4,811,false,0,false,false,false,false,45,false,false,false,1,NA,NA,false,false,No Card,
-Combs,27,4,126,false,0,false,false,false,false,35,false,false,false,2,NA,NA,false,false,No Card,
-Combs,28,4,7674,false,0,false,false,false,false,10,false,false,true,2,NA,NA,false,false,No Card,Got stuck on bump
-Combs,29,4,138,false,5,false,false,false,false,35,true,false,true,2,NA,NA,false,false,No Card,138!!!!!!!!!!!!!!!
-Combs,30,4,8724,true,15,false,false,false,true,35,true,false,true,1,NA,NA,false,false,No Card,Shooter broke
-Combs,31,4,7314,false,0,false,false,false,false,0,false,false,false,1,NA,NA,false,true,No Card,
-Combs,32,4,166,true,5,false,false,false,true,5,false,false,false,2,NA,NA,false,true,No Card,Broke
-Combs,33,4,9096,false,0,false,false,false,false,0,false,false,true,1,NA,NA,false,true,No Card,
-Combs,34,4,319,true,15,false,false,false,true,65,false,false,true,4,NA,NA,false,false,No Card,Good
-Combs,35,4,348,false,0,false,false,false,false,10,false,false,false,1,L1,PU,false,false,No Card,
-Aiden kaplan,36,1,10138,false,0,false,false,false,false,10,false,false,true,1,S,NA,false,false,No Card,
-Combs,44,1,131,false,10,false,false,false,true,65,false,false,false,2,NA,NA,false,false,No Card,Intake died towards the end 
-Combs,45,1,1277,true,5,false,true,false,false,15,false,false,true,2,NA,NA,false,false,No Card,
-Combs,46,1,11269,false,0,false,false,false,false,0,false,false,false,1,NA,NA,true,false,No Card,
-Combs,47,1,131,true,0,false,false,false,true,75,false,false,false,1,NA,NA,false,false,No Card,
-Combs,48,1,95,true,20,false,false,false,true,55,true,false,true,1,L1,PU,false,true,No Card,
-D.S.,49,6,58,true,5,false,false,false,false,30,true,false,true,1,S,NA,false,false,No Card,Slow intake and slow shooter
-Combs,49,1,10937,false,0,false,false,false,false,0,false,false,false,1,NA,NA,false,false,No Card,Just a kit bot
-Combs,50,1,4909,true,10,false,false,false,true,135,true,false,true,1,NA,NA,false,false,No Card,Fuel hose 
+scout,startPos,matchNumber,teamNumber,autoOutpost,autoDepot,autoNeutral,autoFuel,autoClimb,teleFuel,travelLocation,teleOutpost,teleDepot,teleNeutral,endClimb,died,defence,notes,timestamp
+test,b1,-1,0,Outpost,Depot,Neutral_Zone,0,Climbed,0,both,Outpost,Depot,Neutral_Zone,t1,Died,Defence,test,2026-03-25 22:55:42.257000+00:00
+TEST,b1,2,5555555,Outpost,Depot,Neutral_Zone,125,Climbed,222,both,Outpost,Depot,Neutral_Zone,t3,Died,Defence,eyehr,2026-04-03 12:51:18.497000+00:00
+EV,b3,1,319,,,Neutral_Zone,35,,0,both,,,Neutral_Zone,none,,,Completely jammed,2026-04-03 15:02:13.914000+00:00
+LH,r2,1,10910,,,,1,,0,bump,,,,none,,Defence,no means of picking up fuel???,2026-04-03 15:02:24.684000+00:00
+EV,b3,2,6690,,,,0,,0,both,,,,none,,,,2026-04-03 15:10:51.848000+00:00
+LH,r2,2,10945,,,,3,,0,both,,,Neutral_Zone,none,,Defence,stayed in enemy zone the whole game,2026-04-03 15:10:59.853000+00:00
+EM,r1,2,10945,,,,5,,0,bump,,,Neutral_Zone,none,,Defence,Never shot fuel ,2026-04-03 15:12:30.499000+00:00
+EV,b3,3,195,,,Neutral_Zone,0,,225,bump,,,Neutral_Zone,none,,,,2026-04-03 15:22:30.349000+00:00
+LH,r2,3,10937,,,,2,,0,bump,,,Neutral_Zone,none,,Defence,stayed in the enemy zone the entire match,2026-04-03 15:22:31.528000+00:00
+EM,r2,3,10937,,,,0,,0,neither,,,Neutral_Zone,none,,Defence,Shooter not working.,2026-04-03 15:22:56.195000+00:00
+LH,r2,4,6933,,,,0,,54,both,,Depot,Neutral_Zone,none,,,,2026-04-03 15:35:33.661000+00:00
+EV,b3,4,2342,,,Neutral_Zone,0,,70,trench,,,Neutral_Zone,none,,,,2026-04-03 15:35:39.009000+00:00
+EM,r2,4,6933,,,,0,,25,neither,,Depot,Neutral_Zone,none,,,,2026-04-03 15:35:51.154000+00:00
+LH,r2,5,2523,,,,7,,66,trench,Outpost,,Neutral_Zone,none,,,,2026-04-03 15:46:15.056000+00:00
+EM,r1,5,8708,,,,0,,5,trench,,,Neutral_Zone,none,,,Bad shooter.,2026-04-03 15:46:15.323000+00:00
+EV,b3,5,125,,,Neutral_Zone,70,,335,both,,,Neutral_Zone,none,,,,2026-04-03 15:46:20.167000+00:00
+4909 - 1,r3,6,10910,,,,0,,2,both,Outpost,,Neutral_Zone,none,,Defence,Shooter speed is slow,2026-04-03 15:57:19.402000+00:00
+Bn,r3,6,1073,,,Neutral_Zone,30,,175,both,,Depot,Neutral_Zone,none,,,Most likely scored more than what I recorded.,2026-04-03 15:57:25.619000+00:00
+4909 - 1,r2,7,9101,,,,0,,1,trench,,,Neutral_Zone,none,Died,,"Would get beached alot, really wobbly, got stuck at the trench.",2026-04-03 16:06:48.795000+00:00
+Bn,r3,7,6329,,,Neutral_Zone,80,,230,both,,Depot,Neutral_Zone,none,,,Probably scored more than what I recorded ,2026-04-03 16:07:18.386000+00:00
+Bn,r3,8,5687,,,Neutral_Zone,60,,129,bump,,Depot,Neutral_Zone,none,,,,2026-04-03 16:14:38.773000+00:00
+4909 - 1,r1,8,10937,,,,0,,0,both,,,,none,,Defence,"It did defense the entire time, and the defense was good.",2026-04-03 16:14:52.484000+00:00
+EM,r1,8,1247,,,,0,,0,trench,,,Neutral_Zone,none,,Defence,,2026-04-03 16:15:51.138000+00:00
+Diddy,b1,9,1073,,,Neutral_Zone,20,,115,neither,,,Neutral_Zone,none,,,Good turret bot,2026-04-03 16:23:30.700000+00:00
+4909 - 1,r1,9,195,,,Neutral_Zone,25,,120,both,,Depot,Neutral_Zone,none,,Defence,"Intake speed is fast, and so is shooter.",2026-04-03 16:23:33.701000+00:00
+Bn,r3,9,11468,,,,0,,0,both,,,Neutral_Zone,none,,Defence,Didn’t move during auto and couldn’t pickup/score fuel,2026-04-03 16:23:59.002000+00:00
+Diddy,b1,10,9056,,,,0,,0,bump,,,,none,,Defence,Push bot,2026-04-03 16:35:50.648000+00:00
+4909 - 1,r1,10,839,,,Neutral_Zone,7,,65,neither,,Depot,Neutral_Zone,none,,Defence,,2026-04-03 16:37:09.228000+00:00
+EM,r1,10,839,,,Neutral_Zone,10,,30,both,,Depot,Neutral_Zone,none,,,,2026-04-03 16:37:16.905000+00:00
+Bn,r3,10,4909,,,,0,,0,both,,,Neutral_Zone,none,,,"Didn’t move during auto, and didn’t shoot any of the fuel it picked up ",2026-04-03 16:37:21.301000+00:00
+Bn,b3,11,1729,,Depot,,10,,55,bump,,Depot,Neutral_Zone,none,,,,2026-04-03 16:47:43.349000+00:00
+EM,r1,11,6922,,,,5,,40,trench,,Depot,Neutral_Zone,none,,,,2026-04-03 16:47:54.053000+00:00
+LH,b1,11,166,,,Neutral_Zone,35,,140,both,Outpost,Depot,Neutral_Zone,none,,,,2026-04-03 16:48:04.289000+00:00
+LH,b1,12,10108,,,,0,,0,neither,,,Neutral_Zone,none,,,"kinda just drove around all game, doing nothing",2026-04-03 16:56:08.029000+00:00
+EM,r1,12,2342,,,Neutral_Zone,0,,60,bump,,,Neutral_Zone,none,,,,2026-04-03 16:56:29.619000+00:00
+LH,b1,13,4909,,,Neutral_Zone,9,,36,trench,,Depot,Neutral_Zone,none,,Defence,"their shooter seems to have broken early in, and went to play defense",2026-04-03 17:10:18.478000+00:00
+Bn,b3,14,839,,,Neutral_Zone,10,,145,trench,,Depot,Neutral_Zone,none,,,,2026-04-03 18:07:11.945000+00:00
+EM,r1,13,95,,,Neutral_Zone,20,,50,neither,,,,none,,,,2026-04-03 18:11:50.982000+00:00
+EM,r1,15,11468,,,,0,,0,trench,,,,none,,Defence,,2026-04-03 18:16:11.558000+00:00
+LH,r3,15,1729,,,Neutral_Zone,15,,35,bump,Outpost,Depot,Neutral_Zone,none,,,,2026-04-03 18:16:13.702000+00:00
+Bn,b3,15,8421,,,,0,,0,trench,,,Neutral_Zone,none,,Defence,"Didn’t move during auto, and never fired any fuel",2026-04-03 18:16:29.843000+00:00
+LH,r3,16,10138,,,,5,,0,trench,,,Neutral_Zone,none,,Defence,"played defense the whole game, which it did a bad job of.",2026-04-03 18:27:24.380000+00:00
+LH,r3,17,2342,,,Neutral_Zone,23,,106,trench,Outpost,Depot,Neutral_Zone,none,,,,2026-04-03 18:37:22.140000+00:00
+LH,r3,18,10108,,,,0,,0,trench,,,Neutral_Zone,none,,Defence,shooter doesn’t work,2026-04-03 18:46:52.859000+00:00
+4909 - 1,b3,18,5687,,,Neutral_Zone,30,,120,both,,Depot,Neutral_Zone,none,,Defence,Fast shooter,2026-04-03 18:47:18.643000+00:00
+LH,r3,19,11269,,,,0,,5,bump,Outpost,,,none,,,,2026-04-03 18:54:40.376000+00:00
+4909 - 1,b3,19,9096,,,,0,,0,trench,,Depot,Neutral_Zone,none,,,"Slow, driver seems unsure of where to go, shooter shoots too low, and bad accuracy.",2026-04-03 18:55:09.366000+00:00
+4909 - 1,b3,20,2342,,,Neutral_Zone,0,,42,both,,,Neutral_Zone,none,,,,2026-04-03 19:03:03.309000+00:00
+LH,r3,20,95,,,Neutral_Zone,30,,169,trench,Outpost,Depot,Neutral_Zone,none,,,,2026-04-03 19:03:12.668000+00:00
+LH,b1,22,10910,,,,0,,0,trench,Outpost,,Neutral_Zone,none,,Defence,,2026-04-03 19:24:25.149000+00:00
+EV,b3,22,10945,,,,0,,2,both,,,Neutral_Zone,none,,,,2026-04-03 19:24:34.989000+00:00
+LH,b1,24,839,,,Neutral_Zone,0,,122,trench,,,Neutral_Zone,none,,,,2026-04-03 19:35:59.145000+00:00
+EV,b3,23,8708,,,,5,,0,bump,,,Neutral_Zone,none,,,Fed team from center,2026-04-03 19:36:06.457000+00:00
+LH,b1,25,1729,,,Neutral_Zone,22,,34,bump,,Depot,Neutral_Zone,none,Died,,died like halfway through,2026-04-03 19:45:00.700000+00:00
+EV,b3,24,5687,,,Neutral_Zone,50,,100,both,,,Neutral_Zone,none,,,,2026-04-03 19:45:11.091000+00:00
+EV,b3,25,6933,,,,0,,35,neither,,,Neutral_Zone,none,,,,2026-04-03 19:53:55.212000+00:00
+EV,r3,26,9101,,,,0,,3,both,,,Neutral_Zone,none,,Defence,,2026-04-03 20:02:40.542000+00:00
+Bn,b3,27,166,Outpost,,Neutral_Zone,75,,15,both,,,Neutral_Zone,none,,,,2026-04-03 20:14:12.782000+00:00
+EV,r3,27,9096,,,,0,,0,both,,,,none,,Defence,,2026-04-03 20:14:28.907000+00:00
+Bn,b3,27,166,,,,15,,95,neither,Outpost,,Neutral_Zone,none,,,,2026-04-03 20:20:45.674000+00:00
+Ev,r3,28,11175,,,,0,,0,both,,,,none,,Defence,Good defense bot,2026-04-03 20:23:24.568000+00:00
+Bn,b3,28,10108,,,,0,,0,trench,,,,none,,Defence,Didn’t move during auto and never picked up/scored fuel,2026-04-03 20:23:32.774000+00:00
+AP,b2,28,10945,,,,0,,10,trench,,,Neutral_Zone,none,,Defence,"good defense, rarely shooting, pushed balls into alliance zone",2026-04-03 20:24:59.178000+00:00
+kb,b1,28,6329,,,Neutral_Zone,90,Climbed,180,both,Outpost,,Neutral_Zone,none,,,,2026-04-03 20:25:04.996000+00:00
+Aiden k,b2,28,10925,,,,35,,0,trench,Outpost,,Neutral_Zone,none,,Defence,Stayed in the red zone.,2026-04-03 20:25:12.144000+00:00
+kb,b1,29,1729,,,,10,,40,bump,,,Neutral_Zone,none,,,,2026-04-03 20:30:54.603000+00:00
+Ev,r3,29,195,,,Neutral_Zone,30,,235,neither,,Depot,Neutral_Zone,none,,,,2026-04-03 20:31:57.475000+00:00
+Bn,b3,29,319,,,Neutral_Zone,15,,145,trench,,Depot,Neutral_Zone,none,,,,2026-04-03 20:32:07.497000+00:00
+Aiden k,b2,29,1512,,,,0,,0,both,,,Neutral_Zone,none,,Defence,"Blocked red from crossing, and did not shoot balls into the hub",2026-04-03 20:33:45.708000+00:00
+Bn,b3,30,2342,,,Neutral_Zone,0,,50,trench,,,Neutral_Zone,none,,,Got stuck in between the trench and bump during auto,2026-04-03 20:40:18.677000+00:00
+kb,b1,30,166,,,Neutral_Zone,0,,100,bump,,,Neutral_Zone,none,,,,2026-04-03 20:40:21.070000+00:00
+EV,r3,30,4909,,,Neutral_Zone,3,,27,neither,,,Neutral_Zone,none,,,Effective at feeding team,2026-04-03 20:40:23.357000+00:00
+Aiden k,b2,30,9101,,,,0,,6,trench,,,Neutral_Zone,none,,Defence,Shot balls on the blue side. Bumped into red team robots.,2026-04-03 20:41:47.055000+00:00
+AP,b3,30,2432,,,Neutral_Zone,0,,100,trench,,Depot,Neutral_Zone,none,,,"fast pickup, medium shooting speed",2026-04-03 20:42:59.661000+00:00
+Ev,r3,31,6690,,,,1,,0,both,,,,none,,Defence,,2026-04-03 20:48:11.822000+00:00
+AP,b3,31,11175,,,,0,,0,trench,,,Neutral_Zone,none,,Defence,"attempted defense, unsure if has working shooting ability but wasn't confident doing so at the very least",2026-04-03 20:49:32.452000+00:00
+Ev,r3,32,8708,,,,5,,16,bump,,,Neutral_Zone,none,,,,2026-04-03 20:59:43.126000+00:00
+EM,r2,32,10066,,,,5,,25,bump,,,Neutral_Zone,none,,,,2026-04-03 20:59:55.957000+00:00
+AP,r1,32,1512,,,Neutral_Zone,12,,20,trench,,,Neutral_Zone,none,,Defence,"No auto shooting, manual aiming",2026-04-03 21:00:16.824000+00:00
+EM,r2,33,10910,,,,0,,5,neither,,,,none,,,,2026-04-03 21:08:50.595000+00:00
+AP,r1,33,6933,,,,0,,50,trench,,,Neutral_Zone,none,,Defence,"moved during auto but got stuck on the bump, very fast ball pickup, horridly slow shooting",2026-04-03 21:10:03.661000+00:00
+Diddy,b3,34,8085,,,Neutral_Zone,25,,145,neither,,,Neutral_Zone,none,,,Good,2026-04-03 21:19:25.780000+00:00
+EM,r2,34,10937,,,,5,,5,trench,,Depot,Neutral_Zone,none,,,,2026-04-03 21:27:05.605000+00:00
+AP,r1,35,6153,,,,0,,1,trench,,,Neutral_Zone,none,,Defence,"during auto moved and shot balls into neutral, slow pickup, slow and inaccurate shooting, stopped during endgame",2026-04-03 21:27:17.299000+00:00
+LH,b1,36,6329,,,Neutral_Zone,72,,304,both,,Depot,Neutral_Zone,none,,,crazy good,2026-04-03 21:36:25.285000+00:00
+EM,r2,35,166,,,,0,,45,neither,,,,none,,,,2026-04-03 21:36:28.652000+00:00
+EM,r2,36,166,,,,0,,70,bump,,,Neutral_Zone,none,,,,2026-04-03 21:37:43.840000+00:00
+EM,r2,37,8421,,,Neutral_Zone,10,,10,neither,,,Neutral_Zone,none,,,Intake broke ,2026-04-03 21:44:45.418000+00:00
+LH,b1,37,5667,,,Neutral_Zone,45,,103,both,,Depot,Neutral_Zone,none,,,,2026-04-03 21:44:51.146000+00:00
+Bn,b2,37,10945,,,,0,,0,neither,,,,none,,Defence,,2026-04-03 21:44:51.537000+00:00
+AP,r1,37,8421,,,,0,,0,neither,,,Neutral_Zone,none,,Defence,"slow intake, primarily played defense",2026-04-03 21:45:20.052000+00:00
+4909 - 1,r2,37,1247,Outpost,,,0,,0,trench,,,Neutral_Zone,none,,Defence,Robot seemed jittery and slow. It stayed on the enemy side most of the time.,2026-04-03 21:45:25.012000+00:00
+LH,b1,38,10910,,,,0,,0,trench,,,,none,,Defence,no way to gather fuel,2026-04-03 21:57:40.487000+00:00
+Bn,b2,38,2523,,Depot,,8,,0,trench,,,Neutral_Zone,none,,Defence,Can’t climb the bump easily ,2026-04-03 21:57:48.936000+00:00
+4909 - 1,r1,38,1073,Outpost,,Neutral_Zone,10,,12,trench,,,Neutral_Zone,none,,Defence,Robot is kind of slow.,2026-04-03 21:57:58.998000+00:00
+Bn,b2,39,10138,,,,5,,0,both,,,Neutral_Zone,none,,Defence,Didn’t move during auto,2026-04-03 22:09:22.366000+00:00
+EM,r2,39,11468,,,,0,,40,bump,,,Neutral_Zone,none,,,,2026-04-03 22:09:44.892000+00:00
+EM,r2,40,1729,,,,5,,50,bump,,,Neutral_Zone,none,Died,,,2026-04-03 22:18:49.627000+00:00
+Bn,b2,40,839,,,,0,,0,neither,,,,none,,Defence,Didn’t shoot,2026-04-03 22:19:23.267000+00:00
+EM,r2,41,2523,,,,8,,0,trench,,,,none,,Defence,Couldn’t intake any balls. Broken?,2026-04-03 22:35:10.593000+00:00
+Diddy,r1,41,6933,,,,0,,50,neither,,,,none,,,Slow shooter,2026-04-03 22:36:04.102000+00:00
+Diddy,r1,42,9096,,,,0,,0,neither,,,,none,,Defence,👎,2026-04-03 22:43:22.910000+00:00
+LH,b1,43,2342,,,Neutral_Zone,15,,112,trench,,Depot,Neutral_Zone,none,,,,2026-04-03 22:44:25.081000+00:00
+EM,r2,42,195,,,,20,,200,bump,,Depot,Neutral_Zone,none,,,,2026-04-03 22:45:13.768000+00:00
+LH,b1,44,6329,,,Neutral_Zone,129,,45,trench,,Depot,Neutral_Zone,none,,,,2026-04-03 23:02:09.761000+00:00
+EM,r2,44,9056,,,,5,,0,neither,,,,none,,Defence,,2026-04-03 23:04:16.241000+00:00
+Diddy,r1,44,8085,,,Neutral_Zone,40,,70,bump,,,Neutral_Zone,none,,,,2026-04-03 23:05:03.067000+00:00
+LH,b1,44,6329,,,Neutral_Zone,85,,365,neither,,Depot,Neutral_Zone,none,,,Last one from me was a mistake,2026-04-03 23:05:05.935000+00:00
+LH,b1,45,166,,,Neutral_Zone,15,,135,both,,Depot,Neutral_Zone,none,,,,2026-04-03 23:13:24.236000+00:00
+EM,r2,46,1729,,,,0,,90,neither,,Depot,Neutral_Zone,none,,,,2026-04-03 23:26:28.571000+00:00
+4909 - 2,b1,50,839,,,Neutral_Zone,0,,60,trench,,,Neutral_Zone,none,,,,2026-04-04 00:05:43.486000+00:00
+4909 - 2,b2,46,1512,,,,6,,80,trench,,,,none,,,,2026-04-04 00:11:04.362000+00:00
+4909 - 2,b3,47,138,,,Neutral_Zone,0,,40,bump,,,Neutral_Zone,none,,,,2026-04-04 00:16:35.897000+00:00
+4909 - 2,b1,48,11269,,,,0,,0,bump,,Depot,Neutral_Zone,none,Died,,,2026-04-04 00:20:18.527000+00:00
+EM,r2,47,10937,,,,0,,0,neither,,,Neutral_Zone,none,,Defence,,2026-04-04 13:26:57.568000+00:00
+Bn,r1,51,6690,,,,0,,0,both,,,,none,,,Moved but didn’t take in or shoot fuel,2026-04-04 13:27:37.519000+00:00
+Bn,r1,52,319,Outpost,,Neutral_Zone,15,,160,trench,,,Neutral_Zone,none,,,,2026-04-04 13:35:12.760000+00:00
+EM,r2,48,8708,,,,0,,35,neither,,Depot,Neutral_Zone,none,,,,2026-04-04 13:36:04.415000+00:00
+Bn,r1,53,839,,,Neutral_Zone,20,,130,trench,,Depot,Neutral_Zone,none,,,,2026-04-04 13:43:40.450000+00:00
+EM,r2,53,10138,,,,4,,0,bump,,,,none,,Defence,,2026-04-04 13:43:44.719000+00:00
+Ev,r3,54,166,,,Neutral_Zone,30,,150,both,,,Neutral_Zone,none,,,,2026-04-04 13:52:51.152000+00:00
+EM,r2,56,8421,,,,0,,25,bump,,,Neutral_Zone,none,,,,2026-04-04 14:05:21.079000+00:00
+Ev,r3,55,5667,,,Neutral_Zone,80,,280,neither,,Depot,Neutral_Zone,none,,,,2026-04-04 14:05:22.272000+00:00
+Ev,r3,56,9101,,,,0,,1,both,,,Neutral_Zone,none,,Defence,,2026-04-04 14:13:37.149000+00:00
+Bn,r1,57,319,,,Neutral_Zone,30,,130,trench,Outpost,Depot,Neutral_Zone,none,,,,2026-04-04 14:24:09.342000+00:00
+Ev,b2,57,8708,,,,5,,5,neither,,,Neutral_Zone,none,,Defence,,2026-04-04 14:24:36.962000+00:00
+EV,r3,58,138,,,Neutral_Zone,0,,35,bump,,,Neutral_Zone,none,,,,2026-04-04 14:33:18.977000+00:00
+Bn,r1,59,10066,,,,10,Climbed,5,bump,,,,none,,Defence,Got stuck on fuel once,2026-04-04 14:42:11.902000+00:00
+Ev,b2,60,1073,,Depot,,25,,0,both,,,Neutral_Zone,none,,Defence,Something broke,2026-04-04 14:51:41.219000+00:00
+Bn,r1,60,11175,,,Neutral_Zone,0,,15,both,Outpost,,Neutral_Zone,none,,Defence,Got stuck on the bump,2026-04-04 14:51:41.761000+00:00
+AP,b3,60,195,,,Neutral_Zone,30,,200,both,,Depot,Neutral_Zone,none,,,very versatile,2026-04-04 14:51:50.681000+00:00
+4909 - 1,r1,61,10937,,,,0,,0,trench,,Depot,Neutral_Zone,none,,,"Bad shooting accuracy, bad driving, and unexperienced driver.",2026-04-04 15:00:10.992000+00:00
+4909 - 1,r1,62,9101,,,,0,,0,both,,,Neutral_Zone,none,,,tank drive bad shuttling,2026-04-04 15:10:05.894000+00:00
+4909 - 1,r2,63,11468,,,,0,,0,trench,,,Neutral_Zone,none,,Defence,Robot beaches a lot and played defense most of the time on the enemy side.,2026-04-04 15:22:18.940000+00:00
+4909 - 1,r3,64,1073,,,Neutral_Zone,20,,50,both,Outpost,,Neutral_Zone,none,,,Their speed is decent,2026-04-04 15:31:38.980000+00:00
